@@ -1,0 +1,42 @@
+🚦 AT89C51 UART Communication using Virtual Terminal (Proteus)
+📌 Project Overview
+
+This project demonstrates serial (UART) communication using the AT89C51 microcontroller.
+The microcontroller transmits characters via UART, which are displayed on a Virtual Terminal in Proteus.
+
+The project is implemented using:
+
+Keil µVision for Embedded C programming
+
+Proteus for simulation
+
+🎯 Objective
+
+Configure UART of AT89C51 in Mode 1
+
+Generate 9600 baud rate using Timer 1
+
+Transmit characters (J, A, T) serially
+
+Display transmitted data on Proteus Virtual Terminal
+
+🧰 Components Used
+
+AT89C51 Microcontroller
+
+Virtual Terminal (Proteus)
+
+Crystal Oscillator: 11.0592 MHz
+
+⚙️ Software Tools
+
+Keil µVision (C51 Compiler)
+
+Proteus Design Suite
+
+🔌 Circuit Description
+Crystal Oscillator
+
+Frequency: 11.0592 MHz
+
+Required for accurate baud rate generation
